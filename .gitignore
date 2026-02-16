@@ -30,6 +30,7 @@ share/python-wheels/
 *.egg
 MANIFEST
 venv/
+.venv/
 env/
 ENV/
 
@@ -92,3 +93,6 @@ test scripts/*.json
 backend/archive/ 
 
 backend/__pycache__
+
+# Digest cache
+backend/digest_cache.db

@@ -6,7 +6,7 @@ A multi-agent system that transforms dense AI research papers and patents into s
 
 - **Paper & Patent Discovery**: Search ArXiv, Google Scholar, and patent databases for relevant AI research
 - **Plain-English Summaries**: Convert academic jargon into clear, actionable insights
-- **PropTech Lens**: Extract specific implications for property portals (REA Group focus)
+- **PropTech Lens**: Extract specific implications for property portals and PropTech companies
 - **Executive Briefs**: Generate shareable digests for leadership teams
 
 ## Architecture
@@ -61,4 +61,4 @@ This project includes `render.yaml` for easy deployment to Render.
 
 ## Built For
 
-REA Group Leadership - Staying ahead of AI innovation in PropTech.
+Product & Design leaders staying ahead of AI innovation in PropTech.
